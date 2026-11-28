@@ -300,8 +300,8 @@ export default {
 		cardTelValue: "Show the number →",
 	},
 	riviera: {
-		seoTitle: "Coffez.ch · Live Portrait Show · Montreux",
-		seoDescription: "Live portrait entertainment for corporate and private events in Switzerland. Hand-drawn in 3 minutes. Trusted by UBS, Roche, IWC Schaffhausen, Sisley Paris, Manor.",
+		seoTitle: "Live Caricaturist for Events in Switzerland · Coffez",
+		seoDescription: "Hand-drawn live portraits in 3 minutes, with music, for corporate and private events across Switzerland. UBS, IWC Schaffhausen, Sisley Paris.",
 		promoStrong: "Holiday season 2026",
 		seqEyebrow: "The sequence",
 		seqTitle: "They dance. Then they see themselves.",
@@ -343,6 +343,7 @@ export default {
 		faqIntroLink: "packages",
 		faqIntroPost: "Bespoke work is built case by case, together with you.",
 		faq: [
+			{ q: "Do you offer live caricatures for weddings and private parties?", a: "Yes. Each guest enjoys their own session with music, joins in, then discovers their original portrait, hand-drawn in 3 minutes and showing them at their best. They take it home. Packages from CHF 1’100 for 3 hours, travel included, anywhere in Switzerland." },
 			{ q: "Is travel included?", a: "Yes, in the packages, travel and equipment are included at no extra cost. For bespoke work, it depends on the setup chosen: screen, control desk, on-site printing or a specific installation. It's itemised in the quote, line by line." },
 			{ q: "What time does Pascal arrive on the day?", a: "At least 30 minutes before the event starts." },
 			{ q: "How many people get drawn in 3 hours?", a: "It depends on your choice. The drawing itself takes 3 minutes, but each portrait is a whole sequence: welcoming the guest, drawing to music, playing, revealing — and only then comes the photo of the moment." },

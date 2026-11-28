@@ -806,6 +806,25 @@ useHead({
   meta: [
     { name: 'description', content: () => t('riviera.seoDescription') }
   ],
+  script: [
+    {
+      type: 'application/ld+json',
+      innerHTML: JSON.stringify({
+        '@context': 'https://schema.org',
+        '@type': 'EntertainmentBusiness',
+        name: 'Coffez',
+        url: 'https://coffez.ch',
+        description: "Portraits dessinés à la main en 3 minutes, en direct et en musique, pour événements d'entreprise et privés en Suisse.",
+        founder: { '@type': 'Person', name: 'Pascal Coffez' },
+        address: { '@type': 'PostalAddress', addressLocality: 'Montreux', addressCountry: 'CH' },
+        areaServed: { '@type': 'Country', name: 'Switzerland' },
+        knowsAbout: ['caricature live', 'portrait live', 'Karikaturist', 'Schnellzeichner', 'live caricature'],
+        priceRange: 'dès CHF 1100',
+        telephone: '+41791237833',
+        sameAs: ['https://www.instagram.com/pascalcoffez', 'https://www.linkedin.com/in/coffez/']
+      })
+    }
+  ],
   link: [
     { rel: 'preconnect', href: 'https://fonts.googleapis.com' },
     { rel: 'preconnect', href: 'https://fonts.gstatic.com', crossorigin: '' },

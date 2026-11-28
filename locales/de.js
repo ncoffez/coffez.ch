@@ -300,8 +300,8 @@ export default {
 		cardTelValue: "Nummer anzeigen →",
 	},
 	riviera: {
-		seoTitle: "Coffez.ch · Live-Porträt · Montreux",
-		seoDescription: "Live-Porträt für Firmen- und Privatanlässe in der Schweiz. Handgezeichnet in 3 Minuten. UBS, Roche, IWC Schaffhausen, Sisley Paris, Manor.",
+		seoTitle: "Karikaturist & Schnellzeichner für Events · Schweiz · Coffez",
+		seoDescription: "Live-Porträts, von Hand in 3 Minuten gezeichnet – mit Musik, für Firmenevents und private Feiern in der ganzen Schweiz. UBS, IWC, Sisley Paris.",
 		promoStrong: "Weihnachten & Jahresend-Events 2026",
 		seqEyebrow: "Der Ablauf",
 		seqTitle: "Sie tanzen. Dann sehen sie sich selbst.",
@@ -343,6 +343,7 @@ export default {
 		faqIntroLink: "Pakete",
 		faqIntroPost: "Massgeschneiderte Lösungen entstehen von Fall zu Fall, gemeinsam mit Ihnen.",
 		faq: [
+			{ q: "Zeichnen Sie auch Live-Karikaturen für Hochzeiten und private Feiern?", a: "Ja. Jeder Gast erlebt seine Sitzung mit Musik, macht mit und entdeckt dann sein Originalporträt, von Hand in 3 Minuten gezeichnet, das ihn von seiner besten Seite zeigt. Er nimmt es mit nach Hause. Pakete ab CHF 1’100 für 3 Stunden, Transport inbegriffen, in der ganzen Schweiz." },
 			{ q: "Sind die Fahrtkosten inbegriffen?", a: "Ja, im Paket sind Transport und Material ohne Zusatzkosten inbegriffen. Bei Massgeschneidert hängt es vom gewählten Setup ab: Bildschirm, Regie, Druck vor Ort oder Spezialinstallation. Das steht Zeile für Zeile in der Offerte." },
 			{ q: "Wann trifft Pascal am Eventtag ein?", a: "Mindestens 30 Minuten vor Beginn des Anlasses." },
 			{ q: "Wie viele Porträts in 3 Stunden?", a: "Das hängt von Ihrer Wahl ab. Die Zeichnung dauert 3 Minuten, aber jedes Porträt ist eine ganze Sequenz: Gast empfangen, zur Musik zeichnen, spielen, enthüllen — und erst dann kommt das Erinnerungsfoto." },

@@ -299,8 +299,8 @@ export default {
 		cardTelValue: "Afficher le numéro →",
 	},
 	riviera: {
-		seoTitle: "Coffez.ch · Portrait live · Montreux",
-		seoDescription: "Portrait live pour événements d'entreprise et privés en Suisse. Dessin à la main en 3 minutes. UBS, Roche, IWC Schaffhausen, Sisley Paris, Manor.",
+		seoTitle: "Caricaturiste live pour événements en Suisse · Coffez",
+		seoDescription: "Portraits dessinés à la main en 3 minutes, en direct et en musique, pour vos événements d'entreprise et privés partout en Suisse. UBS, IWC, Sisley Paris.",
 		promoStrong: "Fêtes de fin d'année 2026",
 		seqEyebrow: "La séquence",
 		seqTitle: "Ils dansent. Puis ils se découvrent.",
@@ -342,6 +342,7 @@ export default {
 		faqIntroLink: "formules",
 		faqIntroPost: "Le sur mesure se construit au cas par cas, avec vous.",
 		faq: [
+			{ q: "Faites-vous de la caricature live pour les mariages et les fêtes privées ?", a: "Oui. Chaque invité vit sa séance en musique, entre dans le jeu, puis découvre son portrait original, dessiné à la main en 3 minutes et qui le met en valeur. Il repart avec. Formules dès CHF 1’100 pour 3 heures, transport compris, partout en Suisse." },
 			{ q: "Les déplacements sont-ils inclus ?", a: "Oui, en formule, transport et matériel compris, sans supplément. Sur mesure, ça dépend du dispositif retenu : écran, régie, impression sur site ou installation spécifique. Ça figure au devis, ligne par ligne." },
 			{ q: "À quelle heure Pascal arrive-t-il le jour J ?", a: "30 minutes minimum avant le début de l'événement." },
 			{ q: "Combien de personnes dessinées en 3 heures ?", a: "Ça dépend de votre choix. Le dessin prend 3 minutes, mais chaque portrait, c'est toute une séquence : on accueille l'invité, on dessine en musique, on joue, on révèle, et là seulement vient la photo du moment." },

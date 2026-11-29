@@ -65,6 +65,16 @@
     <a :href="FICHE" target="_blank" rel="noopener" class="hero-link">{{ c.readOnline }}</a>
   </article>
 
+  <!-- 4. Presse -->
+  <section class="press">
+    <h2 class="press-h">{{ c.pressTitle }}</h2>
+    <a :href="EDITO" target="_blank" rel="noopener" class="press-fig">
+      <img src="/wer-ist-wer/editorial-robin-blanck.jpg" :alt="c.pressAlt" loading="lazy" decoding="async">
+    </a>
+    <p class="press-cap">{{ c.pressCap }}</p>
+    <a :href="EDITO" target="_blank" rel="noopener" class="hero-link">{{ c.pressRead }}</a>
+  </section>
+
 </main>
 
   </div>
@@ -75,6 +85,7 @@ definePageMeta({ layout: false })
 
 const FICHE = 'https://weristwer.shn.ch/seite-3/269'
 const SITE = 'https://weristwer.shn.ch/'
+const EDITO = 'https://www.shn.ch/forum-meinung/meinung/2026-11-21/neue-ausgabe-des-wer-ist-wer-aber-wer-sind-wir-eigentlich'
 
 const lang = ref('de')
 
@@ -87,6 +98,10 @@ const TXT = {
     artSrc: 'Mein Porträt, Seite 55 · Kultur',
     readOnline: 'Porträt auf shn.ch lesen →',
     photoAlt: 'Pascal Coffez, Porträt im «Wer ist wer in Schaffhausen» 2026',
+    pressTitle: 'Presse',
+    pressCap: 'Editorial von Robin Blanck, Chefredaktor «Schaffhauser Nachrichten» · Schaffhauser Magazin, November 2026, Seite 5',
+    pressAlt: 'Editorial «Schaffhauser Magazin», Seite 5, von Robin Blanck',
+    pressRead: 'Editorial online lesen →',
     role: 'Pressezeichner, Porträtist und Maler unter dem Pseudonym Don S. *1957 in Sainghin-en-Weppes / Frankreich',
     body: 'Nach seinem Kommunikationsstudium war Pascal Coffez in Paris Chefredaktor der beiden Magazine «Entreprise CNP» und «Diapason» von CNP Assurances. Das Unternehmen war damals Frankreichs grösster Lebensversicherer mit 14 Millionen Kundinnen und Kunden. Heute arbeitet er in der Schweiz als Porträtist an Veranstaltungen wie Firmenempfängen, Fachmessen und Hochzeiten. Seine Rubrik «Mon Dieu» erscheint seit 2017 in den «Schaffhauser Nachrichten». Pascal Coffez lebt seit Anfang 2026 in Montreux.',
     qTitle: 'Das fehlt in Schaffhausen noch',
@@ -108,6 +123,10 @@ const TXT = {
     artSrc: 'Mon portrait, page 55 · Culture',
     readOnline: 'Lire le portrait sur shn.ch →',
     photoAlt: 'Pascal Coffez, portrait dans le « Wer ist wer in Schaffhausen » 2026',
+    pressTitle: 'Presse',
+    pressCap: 'Éditorial de Robin Blanck, rédacteur en chef des « Schaffhauser Nachrichten » · Schaffhauser Magazin, novembre 2026, page 5',
+    pressAlt: 'Éditorial du Schaffhauser Magazin, page 5, par Robin Blanck',
+    pressRead: 'Lire l’éditorial en ligne →',
     role: 'Dessinateur de presse, portraitiste et peintre sous le pseudonyme Don S. Né en 1957 à Sainghin-en-Weppes (France)',
     body: 'Après des études de communication, Pascal Coffez a été à Paris rédacteur en chef des deux magazines « Entreprise CNP » et « Diapason » de CNP Assurances, alors premier assureur-vie de France avec 14 millions de clients. Aujourd’hui, il travaille en Suisse comme portraitiste lors d’événements tels que réceptions d’entreprise, salons professionnels et mariages. Sa rubrique « Mon Dieu » paraît depuis 2017 dans les « Schaffhauser Nachrichten ». Pascal Coffez vit à Montreux depuis début 2026.',
     qTitle: 'Ce qui manque encore à Schaffhouse',
@@ -129,6 +148,10 @@ const TXT = {
     artSrc: 'My portrait, page 55 · Culture',
     readOnline: 'Read the portrait on shn.ch →',
     photoAlt: 'Pascal Coffez, portrait in “Wer ist wer in Schaffhausen” 2026',
+    pressTitle: 'Press',
+    pressCap: 'Editorial by Robin Blanck, editor-in-chief of the “Schaffhauser Nachrichten” · Schaffhauser Magazin, November 2026, page 5',
+    pressAlt: 'Editorial in the Schaffhauser Magazin, page 5, by Robin Blanck',
+    pressRead: 'Read the editorial online →',
     role: 'Press cartoonist, portrait artist and painter under the pseudonym Don S. Born 1957 in Sainghin-en-Weppes (France)',
     body: 'After studying communication, Pascal Coffez was editor-in-chief in Paris of the two magazines “Entreprise CNP” and “Diapason” published by CNP Assurances, then France’s largest life insurer with 14 million customers. Today he works in Switzerland as a portrait artist at events such as corporate receptions, trade fairs and weddings. His column “Mon Dieu” has appeared in the Schaffhauser Nachrichten since 2017. Pascal Coffez has lived in Montreux since early 2026.',
     qTitle: 'What Schaffhausen is still missing',
@@ -193,6 +216,12 @@ useHead({
 .vote-root .hero-h1{font-family:'Sora',sans-serif;font-size:clamp(24px,5.5vw,34px);font-weight:800;letter-spacing:-0.02em;line-height:1.1;margin:0 0 14px;}
 .vote-root .hero-link{display:inline-block;color:var(--gold);font-weight:700;font-size:16px;text-decoration:none;border-bottom:1.5px solid var(--gold);}
 .vote-root .art{margin-top:48px;}
+/* Presse */
+.vote-root .press{margin-top:48px;padding-top:32px;border-top:1px solid #E2E8EC;}
+.vote-root .press-h{font-family:'Sora',sans-serif;font-size:22px;font-weight:800;margin:0 0 16px;}
+.vote-root .press-fig{display:block;}
+.vote-root .press-fig img{width:100%;height:auto;display:block;border:1px solid #E2E8EC;border-radius:6px;box-shadow:0 4px 18px rgba(0,0,0,.10);}
+.vote-root .press-cap{font-size:14px;color:#5B6770;margin:12px 0 14px;line-height:1.5;}
 /* Vote */
 .vote-root .vote-sec{margin-top:28px;padding:32px 24px;background:var(--grey-cool);border-radius:20px;}
 .vote-root .vote-h2{font-family:'Sora',sans-serif;font-size:28px;font-weight:800;letter-spacing:-0.02em;margin:0 0 6px;}

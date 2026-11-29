@@ -9,6 +9,7 @@
 <template>
   <div class="riviera-root">
 <!-- ── SPLASH ──────────────────────────────────── -->
+<VoteBadge />
 <div id="splash">
   <div class="splash-joy">Joy.</div>
   <div class="splash-sub">Coffez.ch</div>

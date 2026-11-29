@@ -313,6 +313,7 @@ export default {
 		seqP3: "Ready-to-post clip",
 		promoText: "December dates are booking up now.",
 		promoLink: "Check my dates →",
+		voteBadge: "Vote for me",
 		heroTitle: "Joy.",
 		heroSub: "Live Portrait Show.",
 		heroCta: "Contact",

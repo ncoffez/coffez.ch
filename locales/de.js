@@ -313,6 +313,7 @@ export default {
 		seqP3: "Clip zum Posten bereit",
 		promoText: "Dezember-Termine werden jetzt reserviert.",
 		promoLink: "Termine prüfen →",
+		voteBadge: "Stimmt für mich",
 		heroTitle: "Joy.",
 		heroSub: "Live Portrait Show.",
 		heroCta: "Kontakt",

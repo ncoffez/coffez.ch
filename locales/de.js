@@ -314,6 +314,8 @@ export default {
 		promoText: "Dezember-Termine werden jetzt reserviert.",
 		promoLink: "Termine prüfen →",
 		voteBadge: "Stimmt für mich",
+		annivTitle: "Emotion.",
+		annivPlay: "Video abspielen",
 		heroTitle: "Joy.",
 		heroSub: "Live Portrait Show.",
 		heroCta: "Kontakt",

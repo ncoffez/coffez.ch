@@ -443,6 +443,20 @@
 
 
 
+<!-- ── E2. VIDÉO ANNIVERSAIRE — rien ne charge avant le clic ── -->
+<section class="section bg-white" id="anniversaire" style="padding-top:0;">
+  <div class="wrap" style="max-width:420px;text-align:center;">
+    <h2 class="anniv-h">{{ $t('riviera.annivTitle') }}</h2>
+    <div class="anniv-box">
+      <video v-if="annivPlay" src="/riviera/videos/anniversaire.mp4" poster="/riviera/img/anniversaire-poster.jpg" controls autoplay playsinline preload="none"></video>
+      <button v-else type="button" class="anniv-poster" @click="annivPlay = true" :aria-label="$t('riviera.annivPlay')">
+        <img src="/riviera/img/anniversaire-poster.jpg" alt="" loading="lazy" decoding="async">
+        <span class="anniv-play" aria-hidden="true">▶</span>
+      </button>
+    </div>
+  </div>
+</section>
+
 <!-- ── E. RÉSERVER — récap des deux offres ───────── -->
 <section class="sec section bg-white" id="offres">
   <div class="wrap">
@@ -801,6 +815,7 @@
 definePageMeta({ layout: false })
 
 const { locale, setLocale, t } = useI18n()
+const annivPlay = ref(false)
 
 useHead({
   title: () => t('riviera.seoTitle'),
@@ -1692,6 +1707,12 @@ onMounted(() => {
     .trusted-rule { width: 60px; height: 3px; border-radius: 2px; background: var(--gold); margin: 26px 0 0; opacity: 0.5; }
 
     /* ── BANDEAU ACTUALITÉ (au-dessus du nav, défile avec la page) ── */
+    .anniv-h { font-family:'Sora',sans-serif; font-size:clamp(26px,6vw,34px); font-weight:800; letter-spacing:-0.02em; margin:0 0 20px; }
+    .anniv-box { aspect-ratio:9/16; width:100%; border-radius:18px; overflow:hidden; background:#000; box-shadow:0 10px 30px rgba(0,0,0,.15); }
+    .anniv-box video, .anniv-poster { width:100%; height:100%; display:block; object-fit:cover; }
+    .anniv-poster { position:relative; border:0; padding:0; cursor:pointer; background:#000; }
+    .anniv-poster img { width:100%; height:100%; object-fit:cover; display:block; }
+    .anniv-play { position:absolute; left:50%; top:50%; transform:translate(-50%,-50%); width:76px; height:76px; border-radius:50%; background:rgba(255,255,255,.92); color:#0F1923; font-size:28px; display:flex; align-items:center; justify-content:center; padding-left:5px; box-shadow:0 6px 20px rgba(0,0,0,.3); }
     .promo-bar { background: var(--teal); color:#fff; text-align:center; padding:11px 20px; }
     .promo-bar-text { font-family:'Sora',sans-serif; font-size:13.5px; font-weight:600; letter-spacing:0.01em; }
     .promo-bar-text strong { font-weight:800; }

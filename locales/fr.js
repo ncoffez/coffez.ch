@@ -313,6 +313,8 @@ export default {
 		promoText: "les dates de décembre se réservent maintenant.",
 		promoLink: "Vérifier mes dates →",
 		voteBadge: "Votez pour moi",
+		annivTitle: "Émotion.",
+		annivPlay: "Lire la vidéo",
 		heroTitle: "Joy.",
 		heroSub: "Live Portrait Show.",
 		heroCta: "Contact",

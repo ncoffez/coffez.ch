@@ -314,6 +314,8 @@ export default {
 		promoText: "December dates are booking up now.",
 		promoLink: "Check my dates →",
 		voteBadge: "Vote for me",
+		annivTitle: "Emotion.",
+		annivPlay: "Play the video",
 		heroTitle: "Joy.",
 		heroSub: "Live Portrait Show.",
 		heroCta: "Contact",
